@@ -14,7 +14,7 @@ public class OTPservice {
 	public static boolean SendOTP(String toEmail, int otp) {
 
 		String fromEmail = "ys7428964220@gmail.com";
-		String password = "fxqn ovii gqbf zqvv";
+		String password = "password from goggle account login";
 
 		Properties props = new Properties();
 		props.put("mail.smtp.host", "smtp.gmail.com");
